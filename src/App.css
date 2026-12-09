@@ -4,7 +4,7 @@ body,
     height: 100%;
     margin: 0;
 }
-.flex-container {
+.grid-container {
   display: grid;
   width: 700px;
   height: 400px;
@@ -13,6 +13,6 @@ body,
   grid-template-columns: 1fr 1fr;
 }
 
-.item {
+.grid-container > div {
   background-color: #DAA520;
 }
